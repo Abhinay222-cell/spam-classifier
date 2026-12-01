@@ -16,3 +16,5 @@ To retrain, download the [UCI SMS Spam Collection](https://archive.ics.uci.edu/d
 ## Limitations
 - The dataset is old and mostly English, so newer scams can be missed.
 - Links are not opened or checked. Messages with an http or www link are never shown as "Likely not spam".
+## link of the app
+https://spam-classifier-hxjyzytjpgyp9q2aycuwrb.streamlit.app/
