@@ -8,8 +8,8 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9.1-F7931E?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.67.0-FF4B4B?logo=streamlit&logoColor=white)
 
-### 🚀 [Try the live demo](https://YOUR-APP-NAME.streamlit.app)
-
+### 🚀 [Try the live demo](https://spam-classifier-hxjyzytjpgyp9q2aycuwrb.streamlit.app/)
+git add README.md
 </div>
 
 ---
